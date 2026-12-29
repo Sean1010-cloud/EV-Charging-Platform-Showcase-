@@ -41,9 +41,14 @@ In this recorded run, the manual suite exceeded the stated 85% non-GUI line-cove
 
 **JaCoCo reports:** 
 
-![Manual](assets/Screenshot%202026-12-29%20003038.png))
-![Randoop](assets/Screenshot%202026-12-29%20003100.png))
-![AI-assisted](assets/Screenshot%202026-12-29%20003233.png))
+Manual:
+![Manual](assets/Screenshot%202026-12-29%20003038.png)
+
+Randoop:
+![Randoop](assets/Screenshot%202026-12-29%20003100.png)
+
+AI:
+![AI-assisted](assets/Screenshot%202026-12-29%20003233.png)
 
 ### Mutation testing with PIT
 
