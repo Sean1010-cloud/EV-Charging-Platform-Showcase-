@@ -1,7 +1,5 @@
 # EV-Charging-Platform-Showcase-
 
-# CampusCharge Testing Portfolio
-
 > **Portfolio summary:** A comparison of manually written, Randoop-generated, and AI-assisted tests for a Java campus EV-charging application.
 
 This repository is intended to present the **testing process and results** for an academic software project. The application source code and course-restricted materials are intentionally not included. The project uses fictional campus charging scenarios; no real user, payment, or account data is part of this portfolio.
