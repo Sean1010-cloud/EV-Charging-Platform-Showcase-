@@ -86,6 +86,7 @@ In addition to PIT, five small mutations were introduced one at a time in repres
 This was a small, selected sample rather than a replacement for the broader PIT run. It helped compare how well each suite detected changes to specific expected behaviors.
 
 Results for PIT exercise:
+
 ![PIT results](assets/Screenshot%202026-12-29%20003912.png)
 
 
