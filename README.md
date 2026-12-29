@@ -62,10 +62,15 @@ PIT was used to assess test sensitivity to small changes in production behavior.
 
 Mutation coverage and test strength use different denominators, so they should be reported as separate PIT metrics. The AI-assisted suite had the highest mutation coverage in this snapshot; manual and AI-assisted test strength were tied at the reported whole-percent precision.
 
-**PIT reports:** [Manual](<img width="1137" height="632" alt="image" src="https://github.com/user-attachments/assets/a6ba2852-bfd0-4340-bc9f-f2354ee1f338" />
-) · [Randoop](<img width="1145" height="652" alt="image" src="https://github.com/user-attachments/assets/42b551da-de05-4998-b54d-cfdd7a8be3e1" />
-) · [AI-assisted](<img width="1117" height="637" alt="image" src="https://github.com/user-attachments/assets/0a315d72-b995-464e-a8c7-99a807c1562f" />
-)
+**PIT reports:** 
+Manual:
+![Manual](assets/Screenshot%202026-12-29%20003316.png)
+
+Randoop:
+![Randoop](assets/Screenshot%202026-12-29%20003335.png)
+
+AI:
+![AI-assisted](assets/Screenshot%202026-12-29%20003451.png)
 
 ### Small, manually selected mutation exercise
 
@@ -79,9 +84,9 @@ In addition to PIT, five small mutations were introduced one at a time in repres
 
 This was a small, selected sample rather than a replacement for the broader PIT run. It helped compare how well each suite detected changes to specific expected behaviors.
 
-<!-- Replace the image path with an authorized screenshot committed under screenshots/. -->
-![TODO: Test results for the five-mutant manual exercise](<img width="815" height="416" alt="image" src="https://github.com/user-attachments/assets/1153f978-de10-4e8f-9f88-cf0f272d5cd1" />
-)
+Results for PIT exercise:
+![PIT results](assets/Screenshot%202026-12-29%20003912.png)
+
 
 ## Running the suites in the original project
 
