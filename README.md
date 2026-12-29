@@ -39,7 +39,7 @@ The table below reproduces the documented comparison snapshot. Line and branch c
 
 In this recorded run, the manual suite exceeded the stated 85% non-GUI line-coverage target, and the AI-assisted suite exceeded the stated 80% target. The AI-assisted suite had the highest line and branch coverage in this comparison. Randoop produced many more tests but covered fewer lines and branches, illustrating that test quantity does not necessarily mean greater behavioral coverage.
 
-**JaCoCo reports:** [Manual](assets/Screenshot 2026-12-29 003038.png)
+**JaCoCo reports:** ![Manual](assets/Screenshot 2026-12-29 003038.png)
 ) · [Randoop](<img width="1320" height="442" alt="image" src="https://github.com/user-attachments/assets/85d9684e-4863-4ff2-a178-5f5aaded63c4" />
 ) · [AI-assisted](<img width="1312" height="487" alt="image" src="https://github.com/user-attachments/assets/6851b8b1-479b-4a00-8702-ab1c45ba1161" />
 )
