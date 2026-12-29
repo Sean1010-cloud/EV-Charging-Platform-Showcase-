@@ -63,6 +63,7 @@ PIT was used to assess test sensitivity to small changes in production behavior.
 Mutation coverage and test strength use different denominators, so they should be reported as separate PIT metrics. The AI-assisted suite had the highest mutation coverage in this snapshot; manual and AI-assisted test strength were tied at the reported whole-percent precision.
 
 **PIT reports:** 
+
 Manual:
 ![Manual](assets/Screenshot%202026-12-29%20003316.png)
 
